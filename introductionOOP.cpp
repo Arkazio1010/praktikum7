@@ -21,6 +21,7 @@ int main() {
     mhs.nilai = 95.5;
 
     mhs.printData();
+    
 
 }
  
