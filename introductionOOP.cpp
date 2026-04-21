@@ -20,7 +20,7 @@ int main() {
     mhs.nama = "Abra";
     mhs.nilai = 95.5;
 
-
+    mhs.printData();
 
 }
  
